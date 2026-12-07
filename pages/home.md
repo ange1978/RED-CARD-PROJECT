@@ -2,12 +2,12 @@
 standalone: true
 title: Home
 slug: home
-projeto: ''
+projeto: Red Card
 pageSettings:
-  language: pt-BR
-  link_pt_br: '#'
+  language: en
+  link_pt_br: ''
   link_en: '#'
-  link_es: '#'
+  link_es: ''
   animations: enable_all
   direction: left
   seoTitle: ''
@@ -31,8 +31,8 @@ modules: []
 components:
   - type: Group
     id: main
-    shortTitle: Bem-Vindo
-    longTitle: ''
+    shortTitle: Elections 2026
+    longTitle: Roadblocks
     description: ''
     showInMenu: false
     animations: true
@@ -40,8 +40,10 @@ components:
     customTxtColor: ''
     bgColor: Secondary
     customBgColor: ''
-    backgroundMedia: []
-    overlay: ''
+    backgroundMedia:
+      - type: backgroundVideo
+        videoSrc: /uploads/daily-monitor-update：-at-7pm-past-campaign-time-police-still-held-nup_ug-presid....mp4
+    overlay: dark
     components:
       - type: Columns
         paddingTop: false
@@ -52,10 +54,7 @@ components:
           components:
             - type: Text
               hasDropCap: false
-              content: |-
-                # Bem-vindo à Documental
-
-                #### Sua plataforma de software livre para a criação de geo-narrativas.
+              content: '# **DOCUMENTING ELECTORAL VIOLATIONS IN THE 2026 UGANDAN ELECTION**'
         column2:
           components:
             - type: Spacer
@@ -65,18 +64,18 @@ components:
             - type: Text
               hasDropCap: false
               content: |-
-                Para começar a trabalhar em seu projeto, selecione o modo Editor ou Tela dividida na parte superior esquerda, em seguida, clique em "Work with local repository" para escolher a pasta do projeto em seu computador.
+                Under Article 59 of Uganda’s Constitution, every Ugandan citizen aged 18 or above has the right to vote. It also states that the State shall take all necessary steps to ensure that all citizens qualified to vote register and exercise their right to vote.
 
-                Para saber mais sobre as possibilidades e opções de aplicação dos blocos temáticos, clique no link abaixo.
+                Accordingly, on September 29, 2025, the Electoral Commission of Uganda flagged off the electoral campaigns of the seventh general election in Uganda since the promulgation of the country’s constitution in 1995.
             - type: Spacer
-              desktop: 30px
+              desktop: 100px
               tablet: ''
-              mobile: ''
+              mobile: 50px
             - type: Button
               link:
                 url: https://documental.xyz/docs
                 target: _blank
-                text: Guia de Instalação & Uso
+                text: Timeline of the 2026 General Election
               icon: ''
-              size: ''
+              size: wide
 ---
